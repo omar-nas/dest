@@ -1,0 +1,133 @@
+.service-section {
+  padding: 100px 100px 100px;
+  background: #fff;
+}
+
+.services-header {
+  text-align: center;
+  margin-bottom: 100px; /* مسافة تحت العنوان */
+}
+
+.services-header h2 {
+  font-size: 46px;
+  font-weight: 800;
+  color: #131c2d;
+  position: relative;
+  display: inline-block;
+}
+
+.services-header h2.dark-title {
+  color: #fff;
+}
+
+.services-header h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #131c2d;
+  margin: 10px auto 0;
+  border-radius: 4px;
+}
+
+
+/* كل خدمة (الصورة يسار - النص يمين بشكل افتراضي) */
+.service-container {
+  max-width: 1200px;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+/* الخدمة الثانية (الصورة يمين - النص يسار) */
+.service-container.reverse {
+  flex-direction: row;
+  padding: 100px 100px 100px;
+}
+
+/* اختياري: إزالة المسافة عن آخر عنصر حتى لا تبقى فراغ بالأسفل */
+.service-container:last-child {
+  margin-bottom: 0;
+}
+
+.service-text {
+  flex: 1;
+}
+
+.service-text h2 {
+  font-size: 38px;
+  font-weight: 700;
+  color: #131c2d;
+  margin-bottom: 20px;
+}
+
+.service-text p {
+  font-size: 17px;
+  color: #444;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.service-btn {
+  padding: 10px 20px;
+  background: #131c2d;
+  color: #fff;
+  border-radius: 8% !important;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.service-btn:hover {
+  background: #fff;
+  transform: translateY(-2px);
+  color: #444;
+}
+
+.service-img {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.service-img img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 0 !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  transition: 0.3s ease, filter 0.3s ease;
+}
+
+.service-img img:hover {
+  transform: scale(1.03);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+
+  .service-section {
+    padding: 80px 20px 80px; 
+  }
+
+  .service-container {
+    flex-direction: column;
+    text-align: center;
+    margin-bottom: 80px;
+  }
+
+  .service-container.reverse {
+    flex-direction: column;
+    padding: 0; 
+  }
+
+  .service-text h2 {
+    font-size: 32px;
+  }
+
+  .service-img img {
+    margin-top: 20px; 
+  }
+}
+

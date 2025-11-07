@@ -1,0 +1,63 @@
+/* newsDetails.css */
+
+.news-details-container {
+  width: 80%;
+  margin: 50px auto;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  padding-top: 50px;
+}
+
+.news-details-container img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+
+.news-details-content {
+  padding: 20px;
+ padding-top: 10%;
+}
+
+.news-details-content h2 {
+  font-size: clamp(20px, 2vw, 30px);
+  margin-bottom: 10px;
+}
+
+.news-details-content p {
+  color: #555;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.news-details-content .main-content {
+  color: #333;
+  font-size: clamp(14px, 1.2vw, 18px);
+}
+
+.news-details-content a.read-article-btn {
+  display: inline-block;
+  margin-top: 20px;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+.news-details-content .navigation-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+.news-details-content .navigation-buttons button {
+  padding: 10px 20px;
+  background-color: #555;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}

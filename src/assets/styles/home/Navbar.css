@@ -1,0 +1,135 @@
+.nav-style {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  background-color: #131c2d;
+  padding: 10px 20px;
+  transition: background-color 0.3s ease;
+  height: 70px;
+  overflow: visible;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+}
+
+.nav-style .nav-link {
+  color: #fff !important;
+  margin: 0 18px;
+  transition: color 0.2s ease;
+}
+
+.nav-style .nav-link:hover {
+  color: #c8bd96 !important;
+}
+
+.agbalumo-text {
+  font-family: "Agbalumo", system-ui !important;
+  font-size: 34px;
+  color: #fff;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: transform 0.2s ease;
+}
+
+.agbalumo-text:hover {
+  transform: scale(1.05);  
+}
+
+.nav-style .btn-outline-light {
+  border-color: #fff !important;
+  color: #fff !important;
+  font-weight: 600;
+  transition: 0.3s ease;
+  margin-left: 10px !important;
+}
+
+.nav-style .btn-outline-light:hover {
+  background-color: #fff !important;
+  color: #000 !important;
+  transform: scale(1.05);
+}
+
+.nav-style .logo:hover{
+  color: #fff;
+  font-size: 35px;
+}
+
+.get-started-btn {
+  border-radius: 8% !important;
+  padding: 8px 18px !important;
+  border: 2px solid #131c2d !important;
+  background-color: #fff !important;
+  color: #131c2d !important;
+  transition: 0.3s ease !important;
+}
+
+.get-started-btn:hover {
+  background-color: transparent !important;
+  color: #fff !important;
+  transform: scale(1.05) !important;
+}
+
+/* موبايل */
+.navbar-toggler {
+  border: none;
+  outline: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+.mobile-menu {
+  display: flex;
+  justify-content: space-between;
+  background-color: #131c2d;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  animation: slideDown 0.3s ease;
+}
+
+.mobile-menu .get-started-btn {
+  border-radius: 8% !important;
+  padding: 8px 18px !important;
+  border: 2px solid #131c2d !important;
+  background-color: #fff !important;
+  color: #131c2d !important;
+  transition: 0.3s ease !important;
+}
+
+.mobile-menu .get-started-btn:hover {
+  background-color: transparent !important;
+  color: #fff !important;
+  transform: scale(1.05) !important;
+}
+
+.mobile-menu-left,
+.mobile-menu-right {
+  display: flex;
+  flex-direction: column;
+}
+
+.mobile-menu-left a,
+.mobile-menu-right button {
+  width: 180px;
+  margin: 5px 0;
+  font-weight: 600;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 992px) {
+  .nav-left, .nav-right { display: none !important; }
+  .container-fluid { display: flex; justify-content: space-between; align-items: center; }
+  .logo-container { position: static; transform: none; }
+  .navbar-toggler { display: block !important; }
+}

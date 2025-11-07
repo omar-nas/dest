@@ -1,0 +1,172 @@
+/* 🌍 الوضع العادي */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #ffffff;
+  color: #000000;
+  transition: background-color 0.0s, color 0.4s;
+}
+
+/* 🌑 الوضع المظلم */
+body.dark-mode {
+  background-color: #1b2434;
+  color: #f1f1f1;
+}
+
+/* يمكنك تخصيص ألوان عناصر محددة */
+
+/* ===============================
+   LandingPage
+=============================== */
+
+/* الوضع الداكن */
+body.dark-mode .landing-btn-primary {
+  background-color: #f1f1f1;
+  color: #161718;
+}
+
+body.dark-mode .landing-btn-primary:hover {
+  background-color: #c8c8c8;
+  color: #000;
+}
+
+body.dark-mode .landing-btn-outline {
+  background-color: transparent;
+  border: 1px solid #f1f1f1;
+  color: #f1f1f1;
+}
+
+body.dark-mode .landing-btn-outline:hover {
+  background-color: #f1f1f1;
+  color: #161718;
+}
+/* الوضع الليلي */
+body.dark-mode .animated-line {
+  background-color: #f1f1f1; /* خط أبيض أو فاتح للظهور على الخلفية الداكنة */
+}
+/* ===============================
+   ServicesSection
+=============================== */
+body.dark-mode .service-section {
+  background-color: #1b2434;
+}
+/* body.dark-mode .service-container { color: #000000; } */
+body.dark-mode .service-text h2 { color: #ffffff; }
+body.dark-mode .service-text p { color: #ffffff; }
+body.dark-mode .service-btn { background-color: #fff; color: #131c2d; }
+body.dark-mode .service-btn:hover { background-color: #fff; color: #000; }
+body.dark-mode .service-img img { filter: brightness(0.85); }
+
+
+/* ===============================
+   NewsApi Section
+=============================== */
+
+body.dark-mode .news-section h1{
+ color: #ffffff;
+}
+body.dark-mode .btn-news-page button{
+ background-color: #fff; 
+ color: #131c2d; 
+}
+
+/* ===============================
+   TestimonialsSection
+=============================== */
+/* الوضع الداكن */
+body.dark-mode .testimonials-title {
+  color: #f1f1f1;
+}
+body.dark-mode .testimonials-section {
+  background-color: #0f1623;
+  color: #f1f1f1;
+}
+
+body.dark-mode .testimonial-card {
+  background-color: #1b2434;
+  color: #f1f1f1;
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.05);
+}
+
+body.dark-mode .testimonial-text {
+  color: #ccc;
+}
+
+body.dark-mode .testimonial-card h4 {
+  color: #fff;
+}
+body.dark-mode .testimonial-card::before {
+  background-color: #f1f1f1;
+}
+body.dark-mode .stars {
+  color: #ecece9; /* النجوم تبقى واضحة */
+}
+
+body.dark-mode .client-info img {
+  filter: brightness(0.85);
+}
+
+/*//////////////       FAQ   ///////////////////*/
+
+body.dark-mode .faq-header h2 {
+  color: #fff;
+}
+
+body.dark-mode .faq-item {
+  background: #1b273d;
+  border: 2px solid #fff;
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode .faq-question {
+  color: #fff;
+}
+
+body.dark-mode .faq-answer p {
+  color: #fff;
+}
+
+/* Service Page Dark Mood  */
+
+body.dark-mode .service-page {
+  background-color: #1b2434;
+}
+
+body.dark-mode .service-header h1 {
+  color: #ffffff;
+}
+
+body.dark-mode .service-header p {
+  color: #cccccc;
+}
+
+body.dark-mode .service-card {
+  background-color: #1b273d;
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode .service-content h3 {
+  color: #ffffff;
+}
+
+body.dark-mode .service-content p {
+  color: #cccccc;
+}
+
+body.dark-mode .service-img img {
+  filter: brightness(0.85);
+}
+
+body.dark-mode .extra-text h2 {
+  color: #ffffff;
+}
+
+body.dark-mode .extra-text p {
+  color: #cccccc;
+}
+
+body.dark-mode .extra-image img {
+  filter: brightness(0.75);
+}

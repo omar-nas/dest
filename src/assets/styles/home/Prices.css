@@ -1,0 +1,121 @@
+.prices-section {
+  padding: 100px 100px;
+  background: transparent;
+}
+
+.prices-section.dark {
+  background: #131c2d;
+}
+
+.prices-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.prices-header h2 {
+  font-size: 46px;
+  font-weight: 800;
+  color: #131c2d;
+}
+
+.prices-header h2.dark-title {
+  color: #fff;
+}
+
+.prices-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.price-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 40px 30px;
+  text-align: center;
+  width: 300px;
+  border: #000 solid 2px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 0.3s ease; /* لتنعيم أي تأثير */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+}
+
+.price-card h3 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #131c2d;
+}
+
+.price-card .price {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #131c2d;
+}
+
+.price-card ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 25px;
+  flex-grow: 1;
+}
+
+.price-card ul li {
+  margin-bottom: 12px;
+  font-size: 16px;
+  color: #444;
+}
+
+.price-btn {
+  padding: 10px 25px;
+  background: #131c2d;
+  color: #fff;
+  border-radius: 8%;
+  font-weight: 600;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.price-btn:hover {
+  background: #fff;
+  color: #131c2d;
+}
+
+/* تأثير البطاقة الوسطى */
+.middle-card {
+  transform: translateY(-20px); /* رفع البطاقة الوسطى قليلاً */
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2); /* ظل أكبر وأكثر وضوح */
+  scale: 1.05; /* زيادة حجم البطاقة قليلاً */
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .prices-section {
+    padding: 80px 20px;
+  }
+
+  .prices-container {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .price-card {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    transform: none; /* إلغاء رفع البطاقة على الهاتف */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    scale: 1;
+  }
+
+  .middle-card {
+    transform: none; /* البطاقة الوسطى لا تبقى مرتفعة على الشاشات الصغيرة */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    scale: 1;
+  }
+}

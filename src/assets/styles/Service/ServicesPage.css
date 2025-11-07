@@ -1,0 +1,120 @@
+/* === القسم العام === */
+.service-page {
+  padding: 100px 80px;
+  background-color: #ffffff;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.service-header {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.service-header h1 {
+  font-size: 46px;
+  color: #131c2d;
+  font-weight: 800;
+}
+
+.service-header p {
+  font-size: 18px;
+  color: #555;
+  max-width: 800px;
+  margin: 15px auto 0;
+  line-height: 1.7;
+}
+
+/* === الكروت === */
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 40px;
+}
+
+.service-card {
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.service-img img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: filter 0.3s ease;
+}
+
+.service-content {
+  padding: 25px;
+  text-align: center;
+}
+
+.service-content h3 {
+  font-size: 24px;
+  color: #131c2d;
+  margin-bottom: 12px;
+}
+
+.service-content p {
+  color: #555;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* === السكشن الإضافي === */
+.service-extra-section {
+  margin-top: 120px;
+  text-align: center;
+}
+
+.extra-image img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  max-height: 400px;
+  transition: filter 0.3s ease;
+}
+
+.extra-text {
+  margin-top: 40px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.extra-text h2 {
+  font-size: 38px;
+  color: #131c2d;
+  margin-bottom: 20px;
+  font-weight: 800;
+}
+
+.extra-text p {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.8;
+}
+
+
+
+/* === Responsive === */
+@media (max-width: 900px) {
+  .service-page {
+    padding: 70px 25px;
+  }
+
+  .extra-text h2 {
+    font-size: 30px;
+  }
+
+  .extra-text p {
+    font-size: 16px;
+  }
+}
